@@ -169,11 +169,19 @@ def project(p):
     return svg(W, H, "\n".join(parts), title)
 
 
+# Linked images can't switch with GitHub's theme (it breaks <picture> inside links), so the
+# button and contact cards use ONE palette that reads well on both light and dark pages.
+CHIP = {
+    "bg": "#21262d", "border": "#3d444d", "text": "#f0f6fc", "muted": "#9198a1",
+    "accent": "#3fb950", "surface": "#0d1117",
+}
+
+
 def button(p):
     W, H = 260, 48
     body = (
-        f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="8" fill="{p["accent"]}"/>'
-        + text(W / 2, 30, "Explore the code  →", 16, p["surface"], 600, SANS, "middle")
+        f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="8" fill="#1f883d"/>'
+        + text(W / 2, 30, "Explore the code  →", 16, "#ffffff", 600, SANS, "middle")
     )
     return svg(W, H, body, "Explore the Prospect repository")
 
@@ -227,9 +235,12 @@ def contact(label, value, kind):
 
 
 if __name__ == "__main__":
-    builders = {"header": header, "prospect": project, "button": button}
-    builders.update({name: contact(label, value, kind) for name, label, value, kind in CONTACTS})
-    for name, fn in builders.items():
+    single = {"button": button}
+    single.update({name: contact(label, value, kind) for name, label, value, kind in CONTACTS})
+    for name, fn in single.items():
+        (OUT / f"{name}.svg").write_text(fn(CHIP), encoding="utf-8")
+        print("wrote", f"{name}.svg")
+    for name, fn in {"header": header, "prospect": project}.items():
         for mode, palette in PALETTES.items():
             path = OUT / f"{name}-{mode}.svg"
             path.write_text(fn(palette), encoding="utf-8")
