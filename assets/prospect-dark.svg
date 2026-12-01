@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Prospect: A full-stack B2B prospecting platform, from public data to first contact.">
+<title>Prospect: A full-stack B2B prospecting platform, from public data to first contact.</title>
+<rect x="0.5" y="0.5" width="1199" height="399" rx="14" fill="#161b22" stroke="#30363d"/>
+<rect x="0" y="0" width="6" height="400" rx="3" fill="#3fb950"/>
+<text x="56" y="66" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#3fb950" text-anchor="start" letter-spacing="2">FEATURED PROJECT</text>
+<text x="54" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#f0f6fc" text-anchor="start" letter-spacing="-1">Prospect</text>
+<text x="56" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#f0f6fc" text-anchor="start">A full-stack B2B prospecting platform, from public data to first contact.</text>
+<text x="56" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#9198a1" text-anchor="start">Maps Brazil's Junior Enterprises using public sources only, scores them by fit,</text>
+<text x="56" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#9198a1" text-anchor="start">and tracks every conversation in a kanban pipeline built for a sales team.</text>
+<rect x="56.0" y="256" width="260.0" height="84" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="76.0" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f0f6fc" text-anchor="start">1,515</text>
+<text x="76.0" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">organizations mapped</text>
+<rect x="332.0" y="256" width="260.0" height="84" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="352.0" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f0f6fc" text-anchor="start">27/27</text>
+<text x="352.0" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">Brazilian states covered</text>
+<rect x="608.0" y="256" width="260.0" height="84" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="628.0" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f0f6fc" text-anchor="start">200+</text>
+<text x="628.0" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">automated tests</text>
+<rect x="884.0" y="256" width="260.0" height="84" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="904.0" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f0f6fc" text-anchor="start">4</text>
+<text x="904.0" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">packages in a monorepo</text>
+<rect x="1080.4" y="48" width="63.6" height="26" rx="13" fill="#12261e"/><text x="1112.2" y="65.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#3fb950" text-anchor="middle">Docker</text>
+<rect x="1016.4" y="48" width="56.0" height="26" rx="13" fill="#12261e"/><text x="1044.4" y="65.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#3fb950" text-anchor="middle">Redis</text>
+<rect x="944.8" y="48" width="63.6" height="26" rx="13" fill="#12261e"/><text x="976.6" y="65.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#3fb950" text-anchor="middle">Prisma</text>
+<rect x="842.8" y="48" width="94.0" height="26" rx="13" fill="#12261e"/><text x="889.8" y="65.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#3fb950" text-anchor="middle">PostgreSQL</text>
+<rect x="771.2" y="48" width="63.6" height="26" rx="13" fill="#12261e"/><text x="803.0" y="65.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#3fb950" text-anchor="middle">NestJS</text>
+<rect x="692.0" y="48" width="71.2" height="26" rx="13" fill="#12261e"/><text x="727.6" y="65.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#3fb950" text-anchor="middle">Next.js</text>
+<rect x="590.0" y="48" width="94.0" height="26" rx="13" fill="#12261e"/><text x="637.0" y="65.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#3fb950" text-anchor="middle">TypeScript</text>
+</svg>
