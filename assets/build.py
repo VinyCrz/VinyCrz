@@ -178,8 +178,58 @@ def button(p):
     return svg(W, H, body, "Explore the Prospect repository")
 
 
+# Contact buttons: (file name, label, value shown, icon)
+CONTACTS = [
+    ("contact-linkedin", "LinkedIn", "in/vinicius-cruz", "linkedin"),
+    ("contact-email", "Email", "vinicius.crz456@gmail.com", "email"),
+    ("contact-github", "GitHub", "@VinyCrz", "github"),
+]
+
+GITHUB_MARK = (
+    "M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49"
+    "-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82"
+    ".72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15"
+    "-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82"
+    " 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48"
+    " 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"
+)
+
+
+def icon(kind, x, y, p):
+    """20x20 icon whose top-left corner is (x, y)."""
+    if kind == "linkedin":
+        return (
+            f'<rect x="{x}" y="{y}" width="20" height="20" rx="4" fill="{p["accent"]}"/>'
+            + text(x + 10, y + 15, "in", 13, p["surface"], 700, SANS, "middle")
+        )
+    if kind == "email":
+        return (
+            f'<rect x="{x+0.75}" y="{y+3.75}" width="18.5" height="13.5" rx="2.5" fill="none" '
+            f'stroke="{p["accent"]}" stroke-width="1.5"/>'
+            f'<path d="M{x+2} {y+5.5} L{x+10} {y+11.5} L{x+18} {y+5.5}" fill="none" '
+            f'stroke="{p["accent"]}" stroke-width="1.5" stroke-linejoin="round"/>'
+        )
+    return f'<path transform="translate({x+0.5} {y+0.5}) scale(1.19)" d="{GITHUB_MARK}" fill="{p["accent"]}"/>'
+
+
+def contact(label, value, kind):
+    def render(p):
+        W = round(80 + max(len(label) * 8.2, len(value) * 8.8))
+        H = 64
+        body = "\n".join([
+            f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="10" fill="{p["bg"]}" stroke="{p["border"]}"/>',
+            icon(kind, 20, 22, p),
+            text(56, 27, label.upper(), 11, p["muted"], 600, MONO, spacing=1.2),
+            text(56, 47, value, 14, p["text"], 600, MONO),
+        ])
+        return svg(W, H, body, f"{label}: {value}")
+    return render
+
+
 if __name__ == "__main__":
-    for name, fn in {"header": header, "prospect": project, "button": button}.items():
+    builders = {"header": header, "prospect": project, "button": button}
+    builders.update({name: contact(label, value, kind) for name, label, value, kind in CONTACTS})
+    for name, fn in builders.items():
         for mode, palette in PALETTES.items():
             path = OUT / f"{name}-{mode}.svg"
             path.write_text(fn(palette), encoding="utf-8")
