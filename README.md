@@ -90,8 +90,6 @@ Tools I have used in my own repositories.
 
 I'm happy to talk about internships, projects or anything related to software and infrastructure.
 
-<!-- To show LinkedIn, replace LINKEDIN_URL and move this line out of the comment:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-21262d?style=for-the-badge)](LINKEDIN_URL)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-21262d?style=for-the-badge)](https://www.linkedin.com/in/vinicius-cruz-59ba8237b/)
 [![Email](https://img.shields.io/badge/Email-21262d?style=for-the-badge)](mailto:vinicius.crz456@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-21262d?style=for-the-badge)](https://github.com/VinyCrz)
